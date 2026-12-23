@@ -16,3 +16,14 @@ func main() {
 > 💡 A Go program can be built using ```go build filename_name.go``` and then run like a normal executable file or you can also run it directly using ```go run filename.go```
 
 > 💡 If not using custom package, then package name will be main.
+
+#### Common Data Types
+
+##### Numbers
+Integers
+. int
+. uint (unsigned ints)
+##### String
+##### Error
+##### Boolean
+
