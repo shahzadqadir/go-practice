@@ -25,7 +25,18 @@ Integers
 * uint (unsigned ints)
 * float32
 * float64
-##### String
-##### Error
+* complex64
+* complex128
+** complex numbers comprise 2 float point numbers hence there size is double the size of float type you need.
+
 ##### Boolean
+* true / false
+
+##### String
+* interpreted strings
+"this is an example of interpreted string"
+* raw strings
+`special characters like \n are printed as is not interpreted as new line`
+
+##### Error
 
