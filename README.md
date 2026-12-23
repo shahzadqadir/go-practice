@@ -36,7 +36,8 @@ Integers
 * interpreted strings
 "this is an example of interpreted string"
 * raw strings 
-````
+
+````go
 `special characters like \n are printed as is not interpreted as new line`
 ```
 
