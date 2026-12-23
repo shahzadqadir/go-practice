@@ -20,7 +20,7 @@ func main() {
 #### Common Data Types
 
 ##### Numbers
-Integers
+
 * int
 * uint (unsigned ints)
 * float32
@@ -42,4 +42,4 @@ Integers
 ```
 
 ##### Error
-
+This is not a concrete type, it is an interface. Any type of error can be an implementation of Error type.
