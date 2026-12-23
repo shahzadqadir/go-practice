@@ -23,6 +23,8 @@ func main() {
 Integers
 * int
 * uint (unsigned ints)
+* float32
+* float64
 ##### String
 ##### Error
 ##### Boolean
