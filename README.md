@@ -35,8 +35,9 @@ Integers
 ##### String
 * interpreted strings
 "this is an example of interpreted string"
-* raw strings
+* raw strings 
+````
 `special characters like \n are printed as is not interpreted as new line`
-
+```
 ##### Error
 
