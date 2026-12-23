@@ -21,8 +21,8 @@ func main() {
 
 ##### Numbers
 Integers
-. int
-. uint (unsigned ints)
+* int
+* uint (unsigned ints)
 ##### String
 ##### Error
 ##### Boolean
