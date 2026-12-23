@@ -39,5 +39,6 @@ Integers
 ````
 `special characters like \n are printed as is not interpreted as new line`
 ```
+
 ##### Error
 
