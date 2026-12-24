@@ -100,3 +100,15 @@ Cosntants can be declared in following ways
 	fmt.Println("DNS Server: " +  dns_server)
 	fmt.Println("Location code: " + location)
 ```
+
+#### Variable type conversions
+There is implicit conversion even between different types of numbers. Conversion Syntax
+
+```go
+	// Variable type conversion
+	l := 42	// declare i of type int
+	var j uint8
+	j = uint8(l)
+
+	fmt.Println("Now j is: ", j)
+```

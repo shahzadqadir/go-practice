@@ -41,4 +41,13 @@ func main() {
 	fmt.Println("IP Address: " + ip_address)
 	fmt.Println("DNS Server: " +  dns_server)
 	fmt.Println("Location code: " + location)
+
+	// Variable type conversion
+	l := 42	// declare i of type int
+	var j uint8
+	j = uint8(l)
+
+	fmt.Println("Now j is: ", j)
+
+
 }
