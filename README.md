@@ -80,4 +80,23 @@ Cosntants can be declared in following ways
 	const i2 int = 43
 ```
 
-> #### Go don't allow variables to be delcared and not used. Any unused variables cause compile time error.
+> 💡 #### Go don't allow variables to be delcared and not used. Any unused LOCAL variables cause compile time error.
+
+#### Grouping Variable/Constant Declaration
+
+```go
+	// Grouping multiple declarations
+	var (
+		hostname string
+		ip_address string = "192.168.10.1"
+	)
+	const (
+		dns_server = "4.4.4.4"
+		location = "LDN"
+	)
+	hostname = "edgeldn01"
+	fmt.Println("Hostname: " + hostname)
+	fmt.Println("IP Address: " + ip_address)
+	fmt.Println("DNS Server: " +  dns_server)
+	fmt.Println("Location code: " + location)
+```
