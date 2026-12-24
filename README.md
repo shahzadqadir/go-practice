@@ -43,3 +43,41 @@ func main() {
 
 ##### Error
 This is not a concrete type, it is an interface. Any type of error can be an implementation of Error type.
+
+#### Variable Delcaration
+
+There are different ways to declare a variable
+
+```go
+	// Declare without initialization using variable type
+	var name string
+	// name = "Shahzad"
+	fmt.Println(name)
+
+	// Declare and initialize using explicit variable type
+	var name2 string = "Hamza"
+	fmt.Println(name2)
+
+	// Declare and initialize with implicit variable type
+	var name3 = "Bilal"
+	fmt.Println(name3)
+
+	// shorthand variable declaration and initialization
+	name4 := "Hamayal"
+	fmt.Println(name4)
+```
+
+> Every variable delcared will have a default value, so we can declare a variable and use it without initializing it.
+
+> numbers initialize to 0, boolean to false, string to empty string, and null capable types to null.
+
+#### Constant Delcaration
+
+Cosntants can be declared in following ways
+
+```go
+	const i = 42
+	const i2 int = 43
+```
+
+> #### Go don't allow variables to be delcared and not used. Any unused variables cause compile time error.
