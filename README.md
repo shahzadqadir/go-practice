@@ -130,3 +130,11 @@ To print value stored at memory location of pointer we can use redirection opera
 ```go
 	fmt.Println("Vaule stored at memory location pointer is referring to:", *pointer)
 ```
+
+## Collection Types in Go
+
+#### Array
+An array is a fixe sized, numbered sequence of same data types. You can have an array of ints, booleans, etc. Data types can be built-in or user defined.
+#### Map
+#### Slice
+#### Struct
