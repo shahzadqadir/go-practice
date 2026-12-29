@@ -135,6 +135,43 @@ To print value stored at memory location of pointer we can use redirection opera
 
 #### Array
 An array is a fixe sized, numbered sequence of same data types. You can have an array of ints, booleans, etc. Data types can be built-in or user defined.
-#### Map
+
+Arrays don't have builtin methods, like to do get size of an array. We need to do len(array) there is nothing like array.size() 
+
+##### Declaration Examples
+```go
+	// declare an array of integers, by default they will get all 0 assigned to each element
+	var numbers [3]int
+	fmt.Println(numbers)
+
+	// aray of strings, default is empty string for each element
+	var fruits [3]string
+	fmt.Println(fruits)
+
+	// access first element of array
+	numbers[0] = 99
+	fmt.Println(numbers[0])
+
+	// Declare and initialize array
+	var ages [3]int = {11, 13, 16}
+	fmt.Println(ages)
+```
+> unlike something languages arrays are copied by Value not reference
+
+##### Array copy example
+
+```go
+	arr1 := [3]int{10, 11, 12}
+	arr2 := arr1
+	arr2[1] = 21
+
+	fmt.Println("Array 1:", arr1)
+	fmt.Println("Array 2:", arr2)
+```
+>> notice changing arr2 didn't change arr1 as it was not copied by reference.
+
 #### Slice
+A slice is like an array but single length.
+Offical definition: A slice is a descriptor for a variable-length view over an underlying array.
+#### Map
 #### Struct
