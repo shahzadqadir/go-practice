@@ -49,5 +49,22 @@ func main() {
 
 	fmt.Println("Now j is: ", j)
 
+	// Pointers in Go
+	// declared using *pointer_name. the pointer type must match the type of variable it is pointing to.
 
+	value := 1024
+	var pointer *int
+	pointer = &value
+
+	fmt.Println("Value is:", value)
+	fmt.Println("Memory location is:", pointer)
+	// If I want to print value stored at memory location I can use re-direction operator
+	fmt.Println("Vaule stored at pointer location is:", *pointer)
+
+	// I can use same direct allocation too
+	value2 := 2048
+	pointer2 := &value2
+
+	fmt.Println("Pointer 2 memory location:", pointer2)
+	fmt.Println("Value Pointer 2 is pointing to: ", *pointer2)
 }

@@ -112,3 +112,21 @@ There is implicit conversion even between different types of numbers. Conversion
 
 	fmt.Println("Now j is: ", j)
 ```
+
+#### Declaring Pointers in Go
+
+Pointers can be declared in using redirection operator (*). Example declaration
+
+```go
+	value := 1024
+	var pointer *int
+	pointer = &value
+```
+
+In this example, we delcared a int pointer and then assigned it memory location of variable value. Pointer type must match the variable type which's location it is assigned.
+
+To print value stored at memory location of pointer we can use redirection operator
+
+```go
+	fmt.Println("Vaule stored at memory location pointer is referring to:", *pointer)
+```
