@@ -1,9 +1,7 @@
 
-<div style="background-color:green">
-If you're starting your network automation journey, visit my website for more practical articles, my LinkedIn posts and sample content from my book, Full Stack Network Automation.
+> If you're starting your network automation journey, visit my website for more practical articles, my LinkedIn posts and sample content from my book, Full Stack Network Automation. 
+> https://shahzadqadir.com
 
-https://shahzadqadir.com
-</div>
 
 <hr>
 
