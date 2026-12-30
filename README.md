@@ -1,3 +1,10 @@
+If you're starting your network automation journey, visit my website for more practical articles, my LinkedIn posts and sample content from my book, Full Stack Network Automation.
+
+https://shahzadqadir.com
+
+<hr>
+
+
 # Go Programming Notes
 
 ```go
