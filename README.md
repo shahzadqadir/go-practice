@@ -235,4 +235,13 @@ Slices have update and delete methods that allow update of a slice.
 ```
 
 #### Map
+Map are quite like Slices but indexed by key instead of a numerical index. A key can be any data type. 
+. Maps are mutable - can add and remove key/value pairs from a map
+. additions is like mapName[newKey] = newValue
+. deletion is like delete(mapName[keyToDelete])
+. When copying maps, they are copied by reference
+. No matter what sequence elements of map were added they are stored randomly
+. Equality operator don't work with Maps as they are mutable and passed by reference
+. Maps do have a clone method to allow copy by value
+
 #### Struct
