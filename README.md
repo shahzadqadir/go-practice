@@ -184,5 +184,55 @@ Arrays don't have builtin methods, like to do get size of an array. We need to d
 #### Slice
 A slice is like an array but single length.
 Offical definition: A slice is a descriptor for a variable-length view over an underlying array.
+Slices have update and delete methods that allow update of a slice.
+> Slices are copied by reference, if you need to pass by value the use clone method on slice
+
+##### Create a Slice
+
+```go
+	var numSlice = []int{}
+	fmt.Println("Printing empty slice", numSlice)
+	fmt.Println("Initial length", len((numSlice)))	// prints 0
+
+	// Creating a slice with values
+	var numSliceWithValues = []int{10,20,30}
+	fmt.Println(numSliceWithValues)				// [10 20 30]
+	fmt.Println(len(numSliceWithValues))	// 3
+```
+
+##### Adding to a slice
+
+```go
+	// Adding to an existing slice
+	numSlice = append(numSlice, 40, 50, 60)	
+	fmt.Println(numSlice)		// [40 50 60]
+```
+
+##### Removing from Slice
+
+```go
+	// Removing from slice, original slices never change a new slice is created
+	// and values copied to it. It is same when extending a slice
+	numSliceWithValues = slices.Delete(numSliceWithValues, 0, 1)
+	fmt.Println(numSliceWithValues)		// should remove first element as last index is not included. output: [20 30]
+```
+
+> slices are not comparable so numSliceWithValues == numSlice is a compiler error
+
+##### Copying Slices
+
+> Slices are copied ny reference
+
+```go
+	var newSlice = numSlice
+
+	fmt.Println("numSlice", numSlice)
+	fmt.Println("NEW Slice", newSlice)
+
+	// Changing one will change other
+	newSlice[0] = 99
+	fmt.Println("numSlice now", numSlice)
+```
+
 #### Map
 #### Struct

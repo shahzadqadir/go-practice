@@ -23,4 +23,6 @@ func main() {
 
 	fmt.Println("Array 1:", arr1)
 	fmt.Println("Array 2:", arr2)
+
+	
 }
